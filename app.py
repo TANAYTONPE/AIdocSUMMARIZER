@@ -6,6 +6,7 @@ from file_utils import extract_text
 from summarizer import generate_summary
 
 app = Flask(__name__)
+app.config['TEMPLATES_AUTO_RELOAD'] = True
 
 UPLOAD_FOLDER = "uploads"
 DB_FILE = "history.db"
